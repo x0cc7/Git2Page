@@ -59,7 +59,7 @@ const CONFIG = {
     medium: '',
     dev: '',
     stackoverflow: '',
-    discord: 'MKU8zvHBBJ', // Discord server invite code (e.g. 'abc123') or full invite URL
+    discord: 'z6EAqeK48p', // Discord server invite code (e.g. 'abc123') or full invite URL
     telegram: '',
     website: '',
     phone: '',
