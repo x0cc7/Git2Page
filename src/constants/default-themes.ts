@@ -1,4 +1,4 @@
-// Copyright (c) 2026 zpt0
+// Copyright (c) 2026 x0cc7
 // SPDX-License-Identifier: MIT
 
 export const DEFAULT_THEMES = [

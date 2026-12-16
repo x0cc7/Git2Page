@@ -1,4 +1,4 @@
-// Copyright (c) 2026 zpt0
+// Copyright (c) 2026 x0cc7
 // SPDX-License-Identifier: MIT
 
 // git2page.config.template.ts
@@ -196,7 +196,7 @@ const CONFIG = {
 
   // Optional Footer. Supports plain text or HTML.
   footer: `Made with <a
-      class="text-primary" href="https://github.com/zpt0/Git2Page"
+      class="text-primary" href="https://github.com/x0cc7/Git2Page"
       target="_blank"
       rel="noreferrer"
     >Git2Page</a> and ❤️`,
